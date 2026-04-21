@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #4ffe58, #00f2fe);
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+img {
+    border-radius: 50%;
+}
+
+.job {
+    color: gray;
+}
+
+.section {
+    background: white;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: rgb(49, 0, 128);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
